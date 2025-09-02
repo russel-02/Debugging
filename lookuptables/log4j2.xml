@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <RollingFile name="Log4jAppender" 
+                     fileName="logs/app_log/${date:yyyy-MM-dd-HH-mm-ss-SSS}_Run.log"
+                     filePattern="logs/%d{yyyy-MM-dd-HH-mm-ss-SSS}_Run-%i.log">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+            <Policies>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+                <OnStartupTriggeringPolicy/>
+            </Policies>
+            <DefaultRolloverStrategy max="10"/>
+        </RollingFile>
+	    
+	    <RollingFile name="StatusFile"
+             fileName="logs/status_log/${date:yyyy-MM-dd-HH-mm-ss-SSS}_Status.csv"
+             filePattern="logs/%d{yyyy-MM-dd-HH-mm-ss-SSS}_Status-%i.csv">
+		    <PatternLayout
+		         header="Timestamp,Name,Status,Status Message%n"
+			     pattern="%d{yyyy-MM-dd HH:mm:ss},%logger,%level,%m%n"/> 
+			     <!-- If you want custom variables to add in the column, then use threadcontext to apply in logging -->
+			     <!-- header="Name,Status,Status Message,UserId%n" -->
+			     <!-- pattern="%logger,%level,%m,%X{userId}%n" -->
+		    <Policies>
+			     <SizeBasedTriggeringPolicy size="10MB"/>
+			     <OnStartupTriggeringPolicy/>
+			</Policies>
+			     <DefaultRolloverStrategy max="10"/>
+	     	<Filters>
+	        	<MarkerFilter marker="STATUS"/>
+	     	</Filters>
+		</RollingFile>
+        
+        <RollingFile name="CountsFile"
+                     fileName="logs/counts_log/${date:yyyy-MM-dd-HH-mm-ss-SSS}_Processed.log"
+                     filePattern="logs/%d{yyyy-MM-dd-HH-mm-ss-SSS}_Processed-%i.log">
+	      <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+	      <Policies>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+                <OnStartupTriggeringPolicy/>
+	      </Policies>
+	      <DefaultRolloverStrategy max="10"/>
+	      <Filters>
+	        <MarkerFilter marker="COUNTS"/>
+	      </Filters>
+	    </RollingFile>
+        
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+    </Appenders>
+
+    <Loggers>
+    
+	    <Logger name="countslog" level="info" additivity="false">
+	      <AppenderRef ref="CountsFile"/>
+	      <AppenderRef ref="ConsoleAppender"/>
+	    </Logger>
+	    
+	    <Logger name="countslog" level="info" additivity="false">
+	      <AppenderRef ref="StatusFile"/>
+	    </Logger>
+	    
+        <Root level="info">
+            <AppenderRef ref="Log4jAppender"/>
+	      	<AppenderRef ref="CountsFile"/>
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="StatusFile"/>
+        </Root>
+    </Loggers>
+</Configuration>
