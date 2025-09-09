@@ -92,7 +92,7 @@ public class AppConfig {
 	}
 	
 	public String getDefaultDueDate(String format) {
-		return LocalDate.now(MANILA).format(DateTimeFormatter.ofPattern(format));
+		return LocalDate.now(MANILA).plusDays(15).format(DateTimeFormatter.ofPattern(format));
 	}
 
 	public void setToday(String today) {

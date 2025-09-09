@@ -1,0 +1,8 @@
+2025-09-08 13:34:52 [main] INFO  com.svi.utils.QBXmlUtils - Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN02\51-202505126-0001\51-20250526-0001.xml
+2025-09-08 13:34:52 [main] INFO  com.svi.utils.QBXmlUtils - Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250908_BN02\51-202505126-0001\51-20250526-0001_QB.xml
+2025-09-08 13:34:52 [main] INFO  com.svi.utils.QBXmlUtils - BillAdd QBXML file saved to C:\Users\russel.gilongos\git\QBInputGenerator\output\20250908_BN02\51-202505126-0001\51-20250526-0001_QB.xml
+2025-09-08 13:34:52 [main] INFO  com.svi.main.AT2Main - Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN02\51-202505126-0001\51-20250526-0001.xml
+2025-09-08 13:34:52 [main] INFO  com.svi.main.AT2Main - TOTAL XMLs: 1
+2025-09-08 13:34:52 [main] INFO  com.svi.main.AT2Main - SUCCESS XMLs: 1
+2025-09-08 13:34:52 [main] INFO  com.svi.main.AT2Main - EXCEPTION XMLs: 0
+2025-09-08 13:34:52 [main] INFO  com.svi.main.AT2Main - Program done

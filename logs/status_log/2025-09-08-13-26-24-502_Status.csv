@@ -1,0 +1,8 @@
+Timestamp,Name,Status,Status Message
+2025-09-08 13:26:25,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN01\51-202509108-0001\51-20250908-0001.xml
+2025-09-08 13:26:25,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250908_BN01\51-202509108-0001\51-20250908-0001_QB.xml
+2025-09-08 13:26:25,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN01\51-202509108-0001\51-20250908-0001.xml
+2025-09-08 13:26:25,com.svi.main.AT2Main,ERROR,Unable to create QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN02\51-202509108-0002\51-20250908-0002.xml
+2025-09-08 13:26:26,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN02\51-202509108-0003\51-20250908-0003.xml
+2025-09-08 13:26:26,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250908_BN02\51-202509108-0003\51-20250908-0003_QB.xml
+2025-09-08 13:26:26,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250908_BN02\51-202509108-0003\51-20250908-0003.xml

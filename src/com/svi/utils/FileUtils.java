@@ -82,7 +82,7 @@ public class FileUtils {
 	    if(isException) {
 	    	destinationDir = Paths.get(outputDirectoryExceptionString);
 	    }
-		
+	    
 		// Check if the source file exists
         if (!Files.exists(sourcePath) || !Files.isRegularFile(sourcePath)) {
             logger.error("The source file does not exist or is not a valid file.");
@@ -92,6 +92,7 @@ public class FileUtils {
 
         try {
             // Move the file using Files.move
+        	Files.createDirectories(destinationDir);
             Files.move(sourcePath, destinationPath, StandardCopyOption.REPLACE_EXISTING);
             logger.info("File moved successfully: " + sourcePath.toAbsolutePath() + " to " + destinationPath.toAbsolutePath());
         } catch (IOException e) {

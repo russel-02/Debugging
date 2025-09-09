@@ -48,6 +48,8 @@ public class QBXmlUtils {
             if (!outputFolder.exists()) {
                 outputFolder.mkdirs();
             }
+            
+
         	
             File outputFile = new File(outputFolder, fileNameQB);
             
@@ -242,7 +244,9 @@ public class QBXmlUtils {
         	
         	if(dueDate == null || dueDate.isEmpty()) {
         		dueDate = config.getDefaultDueDate(config.getDateFormatIn());
+
         	}
+        	
         	tempLookupDataMap.put("DATE",txnDate);
         	tempLookupDataMap.put("DUEDATE",dueDate);
         	

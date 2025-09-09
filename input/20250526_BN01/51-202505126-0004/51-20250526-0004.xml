@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><ACCOUNTING>
+    <header>
+        <userid>ACANGO</userid>
+        <elementid>CDCI - SIRUS REALTY SERVICES PHILIPPINES INC INV_000297.DTA</elementid>
+        <schema>DBACCOUNTING_ENCODING_SCHEMA_V2.MDB</schema>
+        <total_rec>1</total_rec>
+        <max_rec>1</max_rec>
+        <total_keystrokes>235</total_keystrokes>
+        <proc_time>05/06/25 17:24:01-05/06/25 17:24:11,05/06/25 17:26:56-05/06/25 17:26:59,05/06/25 17:29:04-05/06/25 17:29:16,05/06/25 17:30:56-05/06/25 17:30:58,05/06/25 17:31:57-05/06/25 17:35:49,05/14/25 16:00:00-05/14/25 16:00:34,05/14/25 16:02:25-05/14/25 16:03:20</proc_time>
+        <proc_duration>348</proc_duration>
+        <eob>Y</eob>
+        <exception_remark/>
+    </header>
+    <record max_subrec="1" no="1" total_subrec="1">
+        <imagename>A:\ACCOUNTING\PROD\ENCODING\IMAGES\TEST\CDCI - SIRUS REALTY SERVICES PHILIPPINES INC INV_000296\CDCI - SIRUS REALTY SERVICES PHILIPPINES INC INV_000296.pdf</imagename>
+        <sub-record eor="Y" no="1">
+            <field label="DOCUMENT TYPE" no="1">
+                <value>SIRUS REALTY INVOICE</value>
+            </field>
+            <field label="CUSTOMER" no="2">
+                <value>CLARK DATA CENTER INC.</value>
+            </field>
+            <field label="VENDOR" no="3">
+                <value>SIRUS REALTY SERVICE PHILIPPINES, INC.</value>
+            </field>
+            <field label="INVOICE_NO" no="4">
+                <value>000124</value>
+            </field>
+            <field label="BILL_DATE" no="5">
+                <value>12/17/2024</value>
+            </field>
+            <field label="DUE_DATE" no="6">
+                <value>01/05/2025</value>
+            </field>
+            <field label="REFERENCE_NO" no="7">
+                <value>71910</value>
+            </field>
+            <field label="RENTAL" no="8">
+                <value>UNIT RENTAL</value>
+            </field>
+            <field label="BILL_FROM" no="9">
+                <value>01/01/2025</value>
+            </field>
+            <field label="BILL_TO" no="10">
+                <value>03/31/2025</value>
+            </field>
+            <field label="AMOUNT" no="11">
+                <value>6112.90</value>
+            </field>
+        </sub-record>
+    </record>
+</ACCOUNTING>

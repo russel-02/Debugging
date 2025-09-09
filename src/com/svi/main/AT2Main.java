@@ -29,14 +29,14 @@ public class AT2Main {
 	}
 
 	private static final Logger LOGGER = LogManager.getLogger(AT2Main.class);
-	private static final Marker COUNT = MarkerManager.getMarker("COUNT");
+	private static final Marker COUNT = MarkerManager.getMarker("COUNTS");
 	private static final Marker STATUS = MarkerManager.getMarker("STATUS");
 
 	public static void main(String[] args) {
 		AppConfig config = new AppConfig();
 		String today = null;
-		if (!isValidInputArgs(args[0]) || args.length != 1) {
-			System.exit(1);
+		if (args.length != 1 || !isValidInputArgs(args[0]) ) {
+			today = config.getToday();
 		} else {
 			today = args[0];
 		}
@@ -74,12 +74,12 @@ public class AT2Main {
 	private static boolean isValidInputArgs(String input) {
 	    DateTimeFormatter DATE_FMT = DateTimeFormatter.ofPattern("yyyyMMdd");
 
-	    if (input.contains(" ") || input == null) {
+	    if (input == null || input.contains(" ")  ) {
 	        LOGGER.error("Input is null or contains spaces: >" + input + "<");
 	        return false;
 	    }
 
-	    if (!input.matches("^\\d{8}BN_\\d{2}$")) {
+	    if (!input.matches("^\\d{8}_BN\\d{2}$")) {
 	        LOGGER.error("Input does not match required pattern yyyyMMdd_BNxx: >" + input + "<");
 	        return false;
 	    }

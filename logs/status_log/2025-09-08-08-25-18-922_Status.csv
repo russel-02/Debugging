@@ -1,0 +1,27 @@
+Timestamp,Name,Status,Status Message
+2025-09-08 08:25:20,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0001\51-20250526-0001.xml
+2025-09-08 08:25:20,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0001\51-20250526-0001_QB.xml
+2025-09-08 08:25:20,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0001\51-20250526-0001.xml
+2025-09-08 08:25:20,com.svi.main.AT2Main,ERROR,Unable to create QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0002\51-20250526-0002.xml
+2025-09-08 08:25:20,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0003\51-20250526-0003.xml
+2025-09-08 08:25:20,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0003\51-20250526-0003_QB.xml
+2025-09-08 08:25:20,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0003\51-20250526-0003.xml
+2025-09-08 08:25:20,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0004\51-20250526-0004.xml
+2025-09-08 08:25:20,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0004\51-20250526-0004_QB.xml
+2025-09-08 08:25:20,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0004\51-20250526-0004.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0005\51-20250526-0005.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0005\51-20250526-0005_QB.xml
+2025-09-08 08:25:21,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0005\51-20250526-0005.xml
+2025-09-08 08:25:21,com.svi.main.AT2Main,ERROR,Unable to create QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0006\51-20250526-0006.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0007\51-20250526-0007.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0007\51-20250526-0007_QB.xml
+2025-09-08 08:25:21,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0007\51-20250526-0007.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0008\51-20250526-0008.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0008\51-20250526-0008_QB.xml
+2025-09-08 08:25:21,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0008\51-20250526-0008.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0009\51-20250526-0009.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0009\51-20250526-0009_QB.xml
+2025-09-08 08:25:21,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0009\51-20250526-0009.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully read data from xml: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0010\51-20250526-0010.xml
+2025-09-08 08:25:21,com.svi.utils.QBXmlUtils,INFO,Successfully generated QBxml: C:\Users\russel.gilongos\git\QBInputGenerator\output\20250526_BN01\51-202505126-0010\51-20250526-0010_QB.xml
+2025-09-08 08:25:21,com.svi.main.AT2Main,INFO,Successfully created QBxml from xml file: C:\Users\russel.gilongos\git\QBInputGenerator\input\20250526_BN01\51-202505126-0010\51-20250526-0010.xml
